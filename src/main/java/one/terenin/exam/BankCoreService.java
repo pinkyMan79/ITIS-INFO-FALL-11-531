@@ -33,7 +33,7 @@ public class BankCoreService implements BankContract {
 
     @Override
     public void deposit(String accountId, long amount) {
-
+        // implement deposit, add verifications and so on
     }
 
     @Override
